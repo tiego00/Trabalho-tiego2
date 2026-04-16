@@ -1,0 +1,14 @@
+n = int(input("Quantidade de alunos: "))
+soma = 0
+contador = 0
+
+for i in range(n):
+    nota = float(input("Digite a nota: "))
+    if 5.0 < nota < 7.0:
+        soma += nota
+        contador += 1
+
+if contador > 0:
+    print("Média:", soma / contador)
+else:
+    print("Nenhuma nota na faixa.")
